@@ -8,11 +8,11 @@ RigtRect is short for rigged rectangle and it's basically a shape layer rectangl
 
 Due to the fact that a RigtRect is made of standard shape layers with an expression rig applied you can very easely style the rectangle with different fills and strokes.
 
-!!! info
+!!! info ""
 
     Add padding to your rigged boxes by using an "offset paths" effector.
 
-!!! warning
+!!! warning ""
 
     Rounded corners work better if you use the rounding option of the rigged rectangle, not by using the "rounded corners" effector.
 
@@ -22,7 +22,7 @@ The RigtRect is also compatible with allmost every After Effects installation, e
 
 The anchor layer determines the point from where the RigtRect layer is scaled and the handle layer defines the point where the RigtRect spans to.
 
-!!! info
+!!! info ""
 
     To keep the number of control layers as low as possible you can define the layer itself as its anchor layer. You then only need a handle layer for a working rig. The effect resets the anchor layer to itself.
 

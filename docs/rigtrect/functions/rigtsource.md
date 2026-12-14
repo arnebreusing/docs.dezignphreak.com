@@ -10,7 +10,7 @@ If you need to keep the proportions of the content of a RigtSource, you need to 
 
 The anchor layer determines the point from where the RigtSource layer is scaled and the handle layer defines the point where the RigtSource spans to.
 
-!!! info
+!!! info ""
 
     To keep the number of control layers as low as possible you can define the layer itself as its anchor layer. You then only need a handle layer for a working rig. The effect resets the anchor layer to itself.
 

@@ -25,7 +25,7 @@ Fix a broken rig of the selected RigtRect or RigtSource layer. [More info →](r
 
 The script will create a new RigtRect between the two selected layers.
 
-!!! info
+!!! info ""
 
     These layers can be any layers that have a position property.
 
@@ -33,6 +33,6 @@ The script will create a new RigtRect between the two selected layers.
 
 If the selection contains a RigtRect or RigtSource, the script tries to relink the rig to the other two layers.
 
-!!! info
+!!! info ""
 
     You can always change the handle layers in the RigtRect / RigtSource effect settings manually, but the 3 layers selection method is way more convinient.
