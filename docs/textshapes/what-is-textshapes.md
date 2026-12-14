@@ -1,8 +1,8 @@
 # What is TextShapes?
 
-{% embed url="https://vimeo.com/342122914/e12da5dd29" %}
-Here is a quick overview of the script and its functions.
-{% endembed %}
+<div class="video-embed"><iframe src="https://player.vimeo.com/video/342122914?h=e12da5dd29" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+
+*Here is a quick overview of the script and its functions.*
 
 With TextShapes you can create background boxes and underlines with a single click.
 

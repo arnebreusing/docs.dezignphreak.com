@@ -1,6 +1,6 @@
 # Functions
 
-![RigtRect button, anchor point position selector & help button](../../.gitbook/assets/rigtrect_panel.png)
+![RigtRect button, anchor point position selector & help button](../../assets/rigtrect_panel.png)
 
 The script depends on the numbers of selected layers:
 
@@ -25,14 +25,14 @@ Fix a broken rig of the selected RigtRect or RigtSource layer. [More info →](r
 
 The script will create a new RigtRect between the two selected layers.
 
-{% hint style="info" %}
-These layers can be any layers that have a position property.
-{% endhint %}
+!!! info
+
+    These layers can be any layers that have a position property.
 
 #### 3 layers selected:
 
 If the selection contains a RigtRect or RigtSource, the script tries to relink the rig to the other two layers.
 
-{% hint style="info" %}
-You can always change the handle layers in the RigtRect / RigtSource effect settings manually, but the 3 layers selection method is way more convinient.
-{% endhint %}
+!!! info
+
+    You can always change the handle layers in the RigtRect / RigtSource effect settings manually, but the 3 layers selection method is way more convinient.

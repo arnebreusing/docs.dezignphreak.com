@@ -1,10 +1,10 @@
 # KBar Support
 
-![](../../.gitbook/assets/rigtrect_kbar-settings.png)
+![](../../assets/rigtrect_kbar-settings.png)
 
-The script has build-in support for the popular [kbar extension](https://aescripts.com/kbar/) by KraftyFX. Simply add the script as a jsx button and assign one of the following arguments. &#x20;
+The script has build-in support for the popular [kbar extension](https://aescripts.com/kbar/) by KraftyFX. Simply add the script as a jsx button and assign one of the following arguments.
 
-&#x20; Leaving the argument field blank will create a regular RigtRect layer.
+Leaving the argument field blank will create a regular RigtRect layer.
 
 `fill` creates a RigtFill rig from the selected layers.
 
