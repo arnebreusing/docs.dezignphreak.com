@@ -48,6 +48,20 @@
   --dp-warning-bg: #33281c;
 }
 
+/* Header: no repository link, so search box moves to the right edge (flush with the TOC) */
+.md-header__source {
+  display: none;
+}
+@media screen and (min-width: 76.25em) {
+  .md-header .md-search {
+    width: 12.1rem;
+    margin-right: -0.4rem;
+  }
+  .md-header .md-search__button {
+    width: 100%;
+  }
+}
+
 /* Logo is black on transparent: invert it in dark mode */
 [data-md-color-scheme="slate"] .md-logo img {
   filter: invert(1);
@@ -55,7 +69,7 @@
 
 /* ---------- Navigation (left sidebar) ---------- */
 
-.md-sidebar--primary {
+.md-sidebar {
   --md-accent-fg-color: var(--dp-accent);
   --md-accent-fg-color--transparent: transparent;
   --md-typeset-a-color: var(--dp-accent);
@@ -79,6 +93,13 @@
   background: none;
 }
 
+/* Table of contents (right): current section in accent colour */
+.md-sidebar--secondary .md-nav__link--active,
+.md-sidebar--secondary .md-nav__link--active:hover {
+  color: var(--dp-accent);
+  background: none;
+}
+
 /* Section titles (RIGTRECT, TEXTSHAPES) */
 .md-sidebar--primary .md-nav__item--section > .md-nav__link {
   color: var(--md-default-fg-color);
@@ -90,7 +111,7 @@
 
 /* Sub-pages of a group: thin line on the left, accent line on the active page */
 .md-sidebar--primary .md-nav__item--nested:not(.md-nav__item--section) > .md-nav > .md-nav__list {
-  margin-left: 0.6rem;
+  margin-left: 1.4rem;
   gap: 0;
 }
 .md-sidebar--primary .md-nav__item--nested:not(.md-nav__item--section) > .md-nav > .md-nav__list > .md-nav__item {
