@@ -2,7 +2,7 @@
 
 Just like a RigtSource the RigtFill can be any After Effects layer with a bounding box. The RigtFill tries to fill out the area of its parent. Combined with a regular RigtRect as an alpha mask, the RigtFill is a perfect companion for responsive animations.
 
-!!! info
+!!! info ""
 
     The RigtFill can also be parented to any other layer (besides camera and audio layers). It allways fills out the space of its parent layer.
 
@@ -16,7 +16,7 @@ While this option is activated, the RigtFill layer covers the whole area of its 
 
 To cover the whole area of the parent layer while staying within the bounding box, you can deactivate the maximize option and add a motion tile effect to enlarge the fill.
 
-!!! warning
+!!! warning ""
 
     You can still modify the size of the RigtFill layer even if the scale property has an expression applied.
 

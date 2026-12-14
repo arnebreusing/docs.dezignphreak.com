@@ -28,7 +28,7 @@ You can also easely reposition the background box by adapting these settings.
 
 #### Time Anchor
 
-!!! info
+!!! info ""
 
     The size of the TextBG is determined by the parent layers bounding box. If you animate the text, the bounding box changes dynamicly.
 

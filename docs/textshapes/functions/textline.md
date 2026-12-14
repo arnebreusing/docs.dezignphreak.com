@@ -10,7 +10,7 @@ Since this layer is technically a shape layer, you can add effects or animations
 
 If you want to have mutliple lines on the same shape layer, simply duplicate the textline shape layer group and the "textline" effect. If the name of the group and the effect match, the group inherit its settings from the effect. Otherwise the settings falls back to the default "textline" effect settings.
 
-!!! info
+!!! info ""
 
     Thanks [Paul Schlemmer](https://paulslemmer.com/tools) for the idea behind the dynamic referencing.
 
@@ -24,7 +24,7 @@ Choose the position/style of the line.
 
 Defines the distance between the line and the source layer. The padding tries to stay constant while changing the stroke width.
 
-!!! warning
+!!! warning ""
 
     To keep this working, don't change the name "textline - Stroke" of the stroke. If you change the stroke (e.g. to a gradient stroke) rename the stroke back to "**textline - Stroke**".
 
@@ -34,7 +34,7 @@ The line is to short? No problem, just extend it left (= start) and right (= end
 
 #### Time Anchor
 
-!!! info
+!!! info ""
 
     The size of the TextLINE is determined by the parent layers bounding box. If you animate the text, the bounding box changes dynamicly.
 
