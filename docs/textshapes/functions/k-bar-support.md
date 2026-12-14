@@ -1,6 +1,6 @@
 # KBar Support
 
-![](../../.gitbook/assets/kbar_settings.png)
+![](../../assets/kbar_settings.png)
 
 The script has built-in support for the popular K-Bar extension. Simply add the script as a jsx button and assign one of the following arguments:
 

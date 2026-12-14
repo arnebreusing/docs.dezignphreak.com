@@ -1,10 +1,10 @@
 # TextBG
 
-After you created the Text Background you can change the main settings via the "textbg" effect on that layer.&#x20;
+After you created the Text Background you can change the main settings via the "textbg" effect on that layer.
 
 #### Shape layer
 
-Since this layer is technically a shape layer, you can add effects or animations like rounded corners via the shape layer menu :arrow\_forward: .
+Since this layer is technically a shape layer, you can add effects or animations like rounded corners via the shape layer menu :arrow_forward: .
 
 #### Mask with Alt-Click
 
@@ -28,8 +28,8 @@ You can also easely reposition the background box by adapting these settings.
 
 #### Time Anchor
 
-{% hint style="info" %}
-The size of the TextBG is determined by the parent layers bounding box. If you animate the text, the bounding box changes dynamicly.
-{% endhint %}
+!!! info
+
+    The size of the TextBG is determined by the parent layers bounding box. If you animate the text, the bounding box changes dynamicly.
 
 To fix the size to a certain point in time of the parent layer, simply disable the Live checkbox and modify the Static slider to your needs (0% = parents inPoint. 100% = parents outPoint).

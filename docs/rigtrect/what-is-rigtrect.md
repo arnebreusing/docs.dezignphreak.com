@@ -1,6 +1,6 @@
 # What is RigtRect?
 
-{% embed url="https://vimeo.com/393247146" %}
+<div class="video-embed"><iframe src="https://player.vimeo.com/video/393247146" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
 The RigtRect script for Adobe After Effects allows a simple and easy workflow for building dynamic and flexible layouts with a few clicks.
 
@@ -18,7 +18,7 @@ The scipt is compatible with After Effects CC 2015 and above.
 
 ### Walkthrough
 
-{% embed url="https://vimeo.com/393246821" %}
+<div class="video-embed"><iframe src="https://player.vimeo.com/video/393246821" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
 Get the script here: [gum.co/rigtrect](https://gum.co/rigtrect)
 
