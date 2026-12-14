@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: DezignPhreak Docs
+  structure:
+    - type: space
+      key: space-1
+      title: DezignPhreak Docs
+      path: documentation
+      default: true
+      content:
+        directory: ./documentation
