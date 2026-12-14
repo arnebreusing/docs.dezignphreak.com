@@ -34,7 +34,6 @@ nav = [
       { "TextLINE" = "textshapes/functions/textline.md" },
       { "KBar Support" = "textshapes/functions/k-bar-support.md" },
     ] },
-    { "Changelog" = "textshapes/changelog.md" },
   ] },
 ]
 extra_css = ["stylesheets/extra.css"]
